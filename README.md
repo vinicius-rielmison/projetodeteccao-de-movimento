@@ -10,8 +10,11 @@ Este repositório documenta meu ambiente de desenvolvimento e o cronograma de es
 ✅ **venv / conda** (para gerenciar ambientes virtuais)  
 ✅ **Visual Studio Code** (VS Code - meu editor principal)  
 ✅ **Jupyter Notebook** (para testes e experimentação)  
-✅ **fazer um print "ola mundo"**
-> Agora consigo desenvolver projetos em Python de forma isolada, organizada e com notebooks interativos!
+
+> ✅ **Primeiros passos realizados com sucesso!**  
+> - Criei meu primeiro ambiente virtual com `venv`  
+> - Instalei o **Jupyter** e rodei meu primeiro notebook  
+> - Executei o comando **"Olá, mundo!"** no terminal do **Windows** 🎉
 
 ---
 
